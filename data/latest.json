@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-01T22:12:07.820041+00:00",
+  "updated_at": "2026-12-02T11:26:38.720336+00:00",
   "market": {
-    "score": 54,
+    "score": 53,
     "label": "Neutral",
     "emoji": "\ud83d\udfe1",
     "components": {
       "trend": 47,
-      "volatility": 64,
+      "volatility": 62,
       "breadth": 55,
-      "sentiment": 55
+      "sentiment": 53
     }
   },
   "trend_strength": {
@@ -18,11 +18,11 @@
     "relation": "EMA20 < EMA50, EMA50 \u2265 EMA200"
   },
   "market_summary": [
-    "\ud83d\udfe1 Overall market is Neutral with a Market Score of 54/100.",
+    "\ud83d\udfe1 Overall market is Neutral with a Market Score of 53/100.",
     "\u25bc Trend: Downtrend (EMA20 < EMA50, EMA50 \u2265 EMA200), 51% confidence.",
-    "Volatility: VIX at 19.3 \u2014 calm conditions.",
+    "Volatility: VIX at 19.7 \u2014 calm conditions.",
     "Breadth: 55.0% of Nasdaq-100 stocks above their 200-day average, more advancers than decliners today (68 vs 32).",
-    "Sentiment: Fear & Greed at 55 (Neutral)."
+    "Sentiment: Fear & Greed at 53 (Neutral)."
   ],
   "sp500": {
     "price": 7404.2001953125,
@@ -35,14 +35,14 @@
     "ema200": 7354.015929144213
   },
   "nasdaq": {
-    "price": 24800.046875,
-    "change_pct": 1.3106465658519584,
-    "sma50": 25845.6062890625,
-    "sma200": 25193.639541015626,
-    "off_52w_high_pct": -10.144070960687257,
-    "ema20": 24599.50629343905,
-    "ema50": 25339.703699060505,
-    "ema200": 25077.540576497337
+    "price": 24800.05078125,
+    "change_pct": 1.310662523269901,
+    "sma50": 25845.6063671875,
+    "sma200": 25193.639560546875,
+    "off_52w_high_pct": -10.14405680749938,
+    "ema20": 24599.50666546286,
+    "ema50": 25339.70385224678,
+    "ema200": 25077.5406153655
   },
   "dow": {
     "price": 50935.328125,
@@ -55,16 +55,16 @@
     "ema200": 50718.11903332462
   },
   "russell": {
-    "price": 2766.056396484375,
-    "change_pct": 0.5378040122063998,
-    "sma50": 2781.2159228515625,
-    "sma200": 2815.0841821289064,
-    "off_52w_high_pct": -9.854046482851075,
-    "ema20": 2741.3010449640888,
-    "ema50": 2786.470890037839,
-    "ema200": 2775.1813051796735
+    "price": 2766.06005859375,
+    "change_pct": 0.5379371188325432,
+    "sma50": 2781.21599609375,
+    "sma200": 2815.084200439453,
+    "off_52w_high_pct": -9.853927134474116,
+    "ema20": 2741.30139373641,
+    "ema50": 2786.4710336499716,
+    "ema200": 2775.181341618573
   },
-  "vix": 19.260000228881836,
+  "vix": 19.670000076293945,
   "breadth": {
     "sectors_above_200sma": 7,
     "sectors_total": 11
@@ -442,7 +442,7 @@
         "above_sma200": false,
         "new_high": false,
         "new_low": false,
-        "rs_rating": 27
+        "rs_rating": 26
       },
       {
         "symbol": "DXCM",
@@ -702,7 +702,7 @@
         "above_sma200": false,
         "new_high": false,
         "new_low": false,
-        "rs_rating": 34
+        "rs_rating": 33
       },
       {
         "symbol": "KDP",
@@ -823,7 +823,7 @@
       },
       {
         "symbol": "PDD",
-        "price": 88.69,
+        "price": 88.7,
         "change_pct": 0.61,
         "above_sma5": true,
         "above_sma10": true,
@@ -1383,12 +1383,12 @@
     ]
   },
   "fear_greed": {
-    "score": 55,
+    "score": 53,
     "rating": "Neutral",
     "components": [
       {
         "name": "VOLATILITY",
-        "val": 79
+        "val": 77
       },
       {
         "name": "MOMENTUM",
@@ -1396,7 +1396,7 @@
       },
       {
         "name": "PUT/CALL",
-        "val": 48
+        "val": 41
       },
       {
         "name": "SAFE HAVEN",
@@ -1409,6 +1409,10 @@
     ]
   },
   "recent_alerts": [
+    {
+      "time": "2026-12-02T11:26:38.720336+00:00",
+      "text": "\u2714 Market remains Neutral"
+    },
     {
       "time": "2026-12-01T22:12:07.820041+00:00",
       "text": "\u26a0 Market shifted to Neutral"
@@ -1423,10 +1427,6 @@
     },
     {
       "time": "2026-11-29T16:56:18.719517+00:00",
-      "text": "\u2714 Market remains Bearish"
-    },
-    {
-      "time": "2026-11-27T15:00:53.890411+00:00",
       "text": "\u2714 Market remains Bearish"
     }
   ]
