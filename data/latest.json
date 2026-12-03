@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-02T11:26:38.720336+00:00",
+  "updated_at": "2026-12-03T02:08:08.539580+00:00",
   "market": {
-    "score": 53,
+    "score": 56,
     "label": "Neutral",
     "emoji": "\ud83d\udfe1",
     "components": {
       "trend": 47,
-      "volatility": 62,
+      "volatility": 68,
       "breadth": 55,
-      "sentiment": 53
+      "sentiment": 58
     }
   },
   "trend_strength": {
@@ -18,55 +18,55 @@
     "relation": "EMA20 < EMA50, EMA50 \u2265 EMA200"
   },
   "market_summary": [
-    "\ud83d\udfe1 Overall market is Neutral with a Market Score of 53/100.",
+    "\ud83d\udfe1 Overall market is Neutral with a Market Score of 56/100.",
     "\u25bc Trend: Downtrend (EMA20 < EMA50, EMA50 \u2265 EMA200), 51% confidence.",
-    "Volatility: VIX at 19.7 \u2014 calm conditions.",
+    "Volatility: VIX at 18.4 \u2014 calm conditions.",
     "Breadth: 55.0% of Nasdaq-100 stocks above their 200-day average, more advancers than decliners today (68 vs 32).",
-    "Sentiment: Fear & Greed at 53 (Neutral)."
+    "Sentiment: Fear & Greed at 58 (Neutral)."
   ],
   "sp500": {
-    "price": 7404.2001953125,
-    "change_pct": 0.8096991312396051,
-    "sma50": 7582.396005859375,
-    "sma200": 7359.670964355469,
-    "off_52w_high_pct": -5.304178079929089,
-    "ema20": 7375.821515245832,
-    "ema50": 7501.383607933878,
-    "ema200": 7354.015929144213
+    "price": 7401.259765625,
+    "change_pct": -0.039712995461160805,
+    "sma50": 7575.1283984375,
+    "sma200": 7362.461162109375,
+    "off_52w_high_pct": -5.341784627390123,
+    "ema20": 7378.244205758134,
+    "ema50": 7497.4571866846245,
+    "ema200": 7355.128509695425
   },
   "nasdaq": {
-    "price": 24800.05078125,
-    "change_pct": 1.310662523269901,
-    "sma50": 25845.6063671875,
-    "sma200": 25193.639560546875,
-    "off_52w_high_pct": -10.14405680749938,
-    "ema20": 24599.50666546286,
-    "ema50": 25339.70385224678,
-    "ema200": 25077.5406153655
+    "price": 24689.01171875,
+    "change_pct": -0.44773723844125923,
+    "sma50": 25794.501015625,
+    "sma200": 25204.19271484375,
+    "off_52w_high_pct": -10.546375326124835,
+    "ema20": 24608.030956252114,
+    "ema50": 25314.186543369193,
+    "ema200": 25078.517156850132
   },
   "dow": {
-    "price": 50935.328125,
-    "change_pct": 0.21957785314208333,
-    "sma50": 51522.61015625,
-    "sma200": 50790.493828125,
-    "off_52w_high_pct": -6.281229392580878,
-    "ema20": 50886.90474695511,
-    "ema50": 51455.522536504664,
-    "ema200": 50718.11903332462
+    "price": 51257.3203125,
+    "change_pct": 0.63215885585306,
+    "sma50": 51510.482734375,
+    "sma200": 50799.11447265625,
+    "off_52w_high_pct": -5.688777884589468,
+    "ema20": 50922.18241986415,
+    "ema50": 51447.749909657236,
+    "ema200": 50725.015385170926
   },
   "russell": {
-    "price": 2766.06005859375,
-    "change_pct": 0.5379371188325432,
-    "sma50": 2781.21599609375,
-    "sma200": 2815.084200439453,
-    "off_52w_high_pct": -9.853927134474116,
-    "ema20": 2741.30139373641,
-    "ema50": 2786.4710336499716,
-    "ema200": 2775.181341618573
+    "price": 2781.239013671875,
+    "change_pct": 0.5487572488155568,
+    "sma50": 2779.0423779296875,
+    "sma200": 2815.757445068359,
+    "off_52w_high_pct": -9.359244025101987,
+    "ema20": 2745.1049765874063,
+    "ema50": 2786.2658577142747,
+    "ema200": 2775.4566352165766
   },
-  "vix": 19.670000076293945,
+  "vix": 18.3799991607666,
   "breadth": {
-    "sectors_above_200sma": 7,
+    "sectors_above_200sma": 0,
     "sectors_total": 11
   },
   "internals": {
@@ -1383,12 +1383,12 @@
     ]
   },
   "fear_greed": {
-    "score": 53,
+    "score": 58,
     "rating": "Neutral",
     "components": [
       {
         "name": "VOLATILITY",
-        "val": 77
+        "val": 85
       },
       {
         "name": "MOMENTUM",
@@ -1396,7 +1396,7 @@
       },
       {
         "name": "PUT/CALL",
-        "val": 41
+        "val": 54
       },
       {
         "name": "SAFE HAVEN",
@@ -1409,6 +1409,10 @@
     ]
   },
   "recent_alerts": [
+    {
+      "time": "2026-12-03T02:08:08.539580+00:00",
+      "text": "\u2714 Market remains Neutral"
+    },
     {
       "time": "2026-12-02T11:26:38.720336+00:00",
       "text": "\u2714 Market remains Neutral"
@@ -1424,10 +1428,6 @@
     {
       "time": "2026-11-30T20:50:34.871860+00:00",
       "text": "\u26a0 Market shifted to Neutral"
-    },
-    {
-      "time": "2026-11-29T16:56:18.719517+00:00",
-      "text": "\u2714 Market remains Bearish"
     }
   ]
 }
