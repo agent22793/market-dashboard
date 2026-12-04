@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04T21:16:24.563435+00:00",
+  "updated_at": "2026-12-04T23:19:25.589397+00:00",
   "market": {
-    "score": 34,
+    "score": 35,
     "label": "Bearish",
     "emoji": "\ud83d\udd34",
     "components": {
       "trend": 5,
-      "volatility": 51,
+      "volatility": 52,
       "breadth": 52,
-      "sentiment": 47
+      "sentiment": 48
     }
   },
   "trend_strength": {
@@ -18,11 +18,11 @@
     "relation": "EMA20 < EMA50, EMA50 \u2265 EMA200"
   },
   "market_summary": [
-    "\ud83d\udd34 Overall market is Bearish with a Market Score of 34/100.",
+    "\ud83d\udd34 Overall market is Bearish with a Market Score of 35/100.",
     "\u25bc Trend: Downtrend (EMA20 < EMA50, EMA50 \u2265 EMA200), 51% confidence.",
-    "Volatility: VIX at 21.9 \u2014 moderate conditions.",
+    "Volatility: VIX at 21.7 \u2014 moderate conditions.",
     "Breadth: 52.0% of Nasdaq-100 stocks above their 200-day average, more decliners than advancers today (40 vs 59).",
-    "Sentiment: Fear & Greed at 47 (Neutral)."
+    "Sentiment: Fear & Greed at 48 (Neutral)."
   ],
   "sp500": {
     "price": 7297.06982421875,
@@ -55,16 +55,16 @@
     "ema200": 50738.055159438474
   },
   "russell": {
-    "price": 2772.90771484375,
-    "change_pct": -0.20845130564320913,
-    "sma50": 2776.589951171875,
-    "sma200": 2816.8969873046876,
-    "off_52w_high_pct": -9.630761582680414,
-    "ema20": 2750.6477376217035,
-    "ema50": 2785.4569804813377,
-    "ema200": 2775.9752013991797
+    "price": 2772.90478515625,
+    "change_pct": -0.20855673939106367,
+    "sma50": 2776.589892578125,
+    "sma200": 2816.89697265625,
+    "off_52w_high_pct": -9.630857061381981,
+    "ema20": 2750.6474586038466,
+    "ema50": 2785.456865591632,
+    "ema200": 2775.9751722480605
   },
-  "vix": 21.850000381469727,
+  "vix": 21.670000076293945,
   "breadth": {
     "sectors_above_200sma": 8,
     "sectors_total": 11
@@ -1383,7 +1383,7 @@
     ]
   },
   "fear_greed": {
-    "score": 47,
+    "score": 48,
     "rating": "Neutral",
     "components": [
       {
@@ -1396,7 +1396,7 @@
       },
       {
         "name": "PUT/CALL",
-        "val": 34
+        "val": 37
       },
       {
         "name": "SAFE HAVEN",
@@ -1424,10 +1424,6 @@
     {
       "time": "2026-12-02T11:26:38.720336+00:00",
       "text": "\u2714 Market remains Neutral"
-    },
-    {
-      "time": "2026-12-01T22:12:07.820041+00:00",
-      "text": "\u26a0 Market shifted to Neutral"
     }
   ]
 }
