@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:32:31.735704+00:00",
+  "updated_at": "2026-12-10T03:49:30.444771+00:00",
   "market": {
     "score": 37,
     "label": "Bearish",
@@ -8,7 +8,7 @@
       "trend": 4,
       "volatility": 56,
       "breadth": 58,
-      "sentiment": 48
+      "sentiment": 47
     }
   },
   "trend_strength": {
@@ -22,7 +22,7 @@
     "\u25bc Trend: Downtrend (EMA20 < EMA50, EMA50 \u2265 EMA200), 50% confidence.",
     "Volatility: VIX at 20.7 \u2014 moderate conditions.",
     "Breadth: 58.0% of Nasdaq-100 stocks above their 200-day average, more advancers than decliners today (52 vs 48).",
-    "Sentiment: Fear & Greed at 48 (Neutral)."
+    "Sentiment: Fear & Greed at 47 (Neutral)."
   ],
   "sp500": {
     "price": 7258.06982421875,
@@ -1383,7 +1383,7 @@
     ]
   },
   "fear_greed": {
-    "score": 48,
+    "score": 47,
     "rating": "Neutral",
     "components": [
       {
@@ -1400,11 +1400,11 @@
       },
       {
         "name": "SAFE HAVEN",
-        "val": 42
+        "val": 36
       },
       {
         "name": "JUNK BONDS",
-        "val": 45
+        "val": 42
       }
     ]
   },
@@ -1424,10 +1424,6 @@
     {
       "time": "2026-12-06T18:27:24.194295+00:00",
       "text": "\u2714 Market remains Bearish"
-    },
-    {
-      "time": "2026-12-04T21:16:24.563435+00:00",
-      "text": "\u26a0 Market shifted to Bearish"
     }
   ]
 }
