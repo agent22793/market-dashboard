@@ -1,72 +1,72 @@
 {
-  "updated_at": "2026-12-11T06:16:45.698761+00:00",
+  "updated_at": "2026-12-12T01:32:57.088901+00:00",
   "market": {
-    "score": 23,
+    "score": 29,
     "label": "Bearish",
     "emoji": "\ud83d\udd34",
     "components": {
-      "trend": 0,
-      "volatility": 29,
+      "trend": 1,
+      "volatility": 44,
       "breadth": 50,
-      "sentiment": 29
+      "sentiment": 38
     }
   },
   "trend_strength": {
     "label": "Downtrend",
     "arrow": "\u25bc",
-    "confidence": 51,
+    "confidence": 52,
     "relation": "EMA20 < EMA50, EMA50 \u2265 EMA200"
   },
   "market_summary": [
-    "\ud83d\udd34 Overall market is Bearish with a Market Score of 23/100.",
-    "\u25bc Trend: Downtrend (EMA20 < EMA50, EMA50 \u2265 EMA200), 51% confidence.",
-    "Volatility: VIX at 26.2 \u2014 elevated conditions.",
+    "\ud83d\udd34 Overall market is Bearish with a Market Score of 29/100.",
+    "\u25bc Trend: Downtrend (EMA20 < EMA50, EMA50 \u2265 EMA200), 52% confidence.",
+    "Volatility: VIX at 23.2 \u2014 moderate conditions.",
     "Breadth: 50.0% of Nasdaq-100 stocks above their 200-day average, more decliners than advancers today (7 vs 93).",
-    "Sentiment: Fear & Greed at 29 (Fear)."
+    "Sentiment: Fear & Greed at 38 (Fear)."
   ],
   "sp500": {
-    "price": 7046.56982421875,
-    "change_pct": -2.913997868886109,
-    "sma50": 7521.681796875,
-    "sma200": 7373.264411621094,
-    "off_52w_high_pct": -9.878082220952022,
-    "ema20": 7312.2931100060105,
-    "ema50": 7442.858964721038,
-    "ema200": 7349.77431376056
+    "price": 7066.169921875,
+    "change_pct": 0.2781509038466634,
+    "sma50": 7509.67619140625,
+    "sma200": 7374.050961914062,
+    "off_52w_high_pct": -9.627407292085655,
+    "ema20": 7288.852806374486,
+    "ema50": 7428.086866087496,
+    "ema200": 7350.327469005815
   },
   "nasdaq": {
-    "price": 23334.33984375,
-    "change_pct": -3.029669936595669,
-    "sma50": 25450.2321484375,
-    "sma200": 25240.413740234377,
-    "off_52w_high_pct": -15.454644269529915,
-    "ema20": 24321.912143277772,
-    "ema50": 25035.981339821188,
-    "ema200": 25021.27146941867
+    "price": 23587.9609375,
+    "change_pct": 1.0869006599213193,
+    "sma50": 25384.559375,
+    "sma200": 25243.961640625,
+    "off_52w_high_pct": -14.53572024016262,
+    "ema20": 24252.012028441794,
+    "ema50": 24979.196313529865,
+    "ema200": 25021.284771061248
   },
   "dow": {
-    "price": 49148.58984375,
-    "change_pct": -3.1271837122361146,
-    "sma50": 51401.145859375,
-    "sma200": 50833.19615234375,
-    "off_52w_high_pct": -9.568749494640949,
-    "ema20": 50690.729871831405,
-    "ema50": 51237.0547109999,
-    "ema200": 50719.77396746186
+    "price": 48993.87890625,
+    "change_pct": -0.3147820476474439,
+    "sma50": 51362.492265625,
+    "sma200": 50830.66955078125,
+    "off_52w_high_pct": -9.85341083669491,
+    "ema20": 50529.125017966515,
+    "ema50": 51149.08716272597,
+    "ema200": 50723.85955065278
   },
   "russell": {
-    "price": 2653.030029296875,
-    "change_pct": -2.9921120244113864,
-    "sma50": 2767.977998046875,
-    "sma200": 2818.043048095703,
-    "off_52w_high_pct": -13.5375829630351,
-    "ema20": 2735.53682372429,
-    "ema50": 2773.7671510071527,
-    "ema200": 2773.623831628446
+    "price": 2646.1591796875,
+    "change_pct": -0.2589812227340671,
+    "sma50": 2764.768583984375,
+    "sma200": 2817.8873937988283,
+    "off_52w_high_pct": -13.761504387882862,
+    "ema20": 2727.024667149358,
+    "ema50": 2768.76292460073,
+    "ema200": 2773.621644634551
   },
-  "vix": 26.229999542236328,
+  "vix": 23.25,
   "breadth": {
-    "sectors_above_200sma": 5,
+    "sectors_above_200sma": 0,
     "sectors_total": 11
   },
   "internals": {
@@ -1383,20 +1383,20 @@
     ]
   },
   "fear_greed": {
-    "score": 29,
+    "score": 38,
     "rating": "Fear",
     "components": [
       {
         "name": "VOLATILITY",
-        "val": 36
+        "val": 56
       },
       {
         "name": "MOMENTUM",
-        "val": 30
+        "val": 31
       },
       {
         "name": "PUT/CALL",
-        "val": 19
+        "val": 37
       },
       {
         "name": "SAFE HAVEN",
@@ -1409,6 +1409,10 @@
     ]
   },
   "recent_alerts": [
+    {
+      "time": "2026-12-12T01:32:57.088901+00:00",
+      "text": "\u2714 Market remains Bearish"
+    },
     {
       "time": "2026-12-11T01:14:05.066875+00:00",
       "text": "\u2714 Market remains Bearish"
