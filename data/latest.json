@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:27:52.428523+00:00",
+  "updated_at": "2026-12-16T22:51:42.625668+00:00",
   "market": {
     "score": 27,
     "label": "Bearish",
@@ -20,7 +20,7 @@
   "market_summary": [
     "\ud83d\udd34 Overall market is Bearish with a Market Score of 27/100.",
     "\u25bc Trend: Downtrend (EMA20 < EMA50, EMA50 \u2265 EMA200), 55% confidence.",
-    "Volatility: VIX at 23.7 \u2014 moderate conditions.",
+    "Volatility: VIX at 23.8 \u2014 moderate conditions.",
     "Breadth: 47.0% of Nasdaq-100 stocks above their 200-day average, more advancers than decliners today (60 vs 39).",
     "Sentiment: Fear & Greed at 38 (Fear)."
   ],
@@ -64,7 +64,7 @@
     "ema50": 2750.1430078378307,
     "ema200": 2768.6613633452007
   },
-  "vix": 23.709999084472656,
+  "vix": 23.770000457763672,
   "breadth": {
     "sectors_above_200sma": 3,
     "sectors_total": 11
