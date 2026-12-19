@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:28:14.609163+00:00",
+  "updated_at": "2026-12-19T17:37:36.994639+00:00",
   "market": {
     "score": 44,
     "label": "Neutral",
@@ -20,7 +20,7 @@
   "market_summary": [
     "\ud83d\udfe1 Overall market is Neutral with a Market Score of 44/100.",
     "\u25bc Trend: Downtrend (EMA20 < EMA50, EMA50 \u2265 EMA200), 54% confidence.",
-    "Volatility: VIX at 17.3 \u2014 calm conditions.",
+    "Volatility: VIX at 17.4 \u2014 calm conditions.",
     "Breadth: 56.0% of Nasdaq-100 stocks above their 200-day average, more advancers than decliners today (85 vs 15).",
     "Sentiment: Fear & Greed at 64 (Greed)."
   ],
@@ -55,16 +55,16 @@
     "ema200": 50624.548243347315
   },
   "russell": {
-    "price": 2687.167724609375,
-    "change_pct": 0.7237117543677396,
-    "sma50": 2746.1737646484376,
-    "sma200": 2818.1358361816406,
-    "off_52w_high_pct": -12.425033306153733,
-    "ema20": 2691.9832436205115,
-    "ema50": 2744.573114547613,
-    "ema200": 2767.0324601763596
+    "price": 2687.169921875,
+    "change_pct": 0.7237941149689897,
+    "sma50": 2746.17380859375,
+    "sma200": 2818.1358471679687,
+    "off_52w_high_pct": -12.424961697127557,
+    "ema20": 2691.983452883904,
+    "ema50": 2744.573200714892,
+    "ema200": 2767.032482039699
   },
-  "vix": 17.329999923706055,
+  "vix": 17.389999389648438,
   "breadth": {
     "sectors_above_200sma": 7,
     "sectors_total": 11
@@ -312,7 +312,7 @@
         "above_sma200": true,
         "new_high": false,
         "new_low": false,
-        "rs_rating": 60
+        "rs_rating": 59
       },
       {
         "symbol": "ASML",
@@ -338,7 +338,7 @@
         "above_sma200": true,
         "new_high": false,
         "new_low": false,
-        "rs_rating": 19
+        "rs_rating": 18
       },
       {
         "symbol": "NVDA",
@@ -391,6 +391,19 @@
         "new_high": false,
         "new_low": false,
         "rs_rating": 35
+      },
+      {
+        "symbol": "PCAR",
+        "price": 103.61,
+        "change_pct": 2.12,
+        "above_sma5": true,
+        "above_sma10": false,
+        "above_sma20": false,
+        "above_sma50": false,
+        "above_sma200": false,
+        "new_high": false,
+        "new_low": false,
+        "rs_rating": 21
       },
       {
         "symbol": "CEG",
@@ -1134,19 +1147,6 @@
         "rs_rating": 36
       },
       {
-        "symbol": "PCAR",
-        "price": 103.61,
-        "change_pct": 0.34,
-        "above_sma5": false,
-        "above_sma10": false,
-        "above_sma20": false,
-        "above_sma50": false,
-        "above_sma200": false,
-        "new_high": false,
-        "new_low": false,
-        "rs_rating": 18
-      },
-      {
         "symbol": "NXPI",
         "price": 273.59,
         "change_pct": 0.3,
@@ -1388,7 +1388,7 @@
     "components": [
       {
         "name": "VOLATILITY",
-        "val": 87
+        "val": 86
       },
       {
         "name": "MOMENTUM",
@@ -1396,7 +1396,7 @@
       },
       {
         "name": "PUT/CALL",
-        "val": 72
+        "val": 70
       },
       {
         "name": "SAFE HAVEN",
@@ -1409,6 +1409,10 @@
     ]
   },
   "recent_alerts": [
+    {
+      "time": "2026-12-19T17:37:36.994639+00:00",
+      "text": "\u2714 Market remains Neutral"
+    },
     {
       "time": "2026-12-18T17:56:11.323184+00:00",
       "text": "\u26a0 Market shifted to Neutral"
