@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T21:22:11.820886+00:00",
+  "updated_at": "2026-12-22T00:28:50.347356+00:00",
   "market": {
-    "score": 45,
+    "score": 42,
     "label": "Neutral",
     "emoji": "\ud83d\udfe1",
     "components": {
       "trend": 6,
       "volatility": 75,
       "breadth": 58,
-      "sentiment": 64
+      "sentiment": 50
     }
   },
   "trend_strength": {
@@ -18,11 +18,11 @@
     "relation": "EMA20 < EMA50, EMA50 \u2265 EMA200"
   },
   "market_summary": [
-    "\ud83d\udfe1 Overall market is Neutral with a Market Score of 45/100.",
+    "\ud83d\udfe1 Overall market is Neutral with a Market Score of 42/100.",
     "\u25bc Trend: Downtrend (EMA20 < EMA50, EMA50 \u2265 EMA200), 54% confidence.",
     "Volatility: VIX at 17.0 \u2014 calm conditions.",
     "Breadth: 58.0% of Nasdaq-100 stocks above their 200-day average, advancers and decliners roughly even today (50 vs 50).",
-    "Sentiment: Fear & Greed at 64 (Greed)."
+    "Sentiment data unavailable this run."
   ],
   "sp500": {
     "price": 7349.16015625,
@@ -64,7 +64,7 @@
     "ema50": 2742.654984792728,
     "ema200": 2766.3433600337084
   },
-  "vix": 16.969999313354492,
+  "vix": 17.0,
   "breadth": {
     "sectors_above_200sma": 7,
     "sectors_total": 11
@@ -1383,32 +1383,15 @@
     ]
   },
   "fear_greed": {
-    "score": 64,
-    "rating": "Greed",
-    "components": [
-      {
-        "name": "VOLATILITY",
-        "val": 87
-      },
-      {
-        "name": "MOMENTUM",
-        "val": 42
-      },
-      {
-        "name": "PUT/CALL",
-        "val": 71
-      },
-      {
-        "name": "SAFE HAVEN",
-        "val": 60
-      },
-      {
-        "name": "JUNK BONDS",
-        "val": 54
-      }
-    ]
+    "score": null,
+    "rating": null,
+    "components": []
   },
   "recent_alerts": [
+    {
+      "time": "2026-12-22T00:28:50.347356+00:00",
+      "text": "\u2714 Market remains Neutral"
+    },
     {
       "time": "2026-12-21T21:22:11.820886+00:00",
       "text": "\u2714 Market remains Neutral"
@@ -1423,10 +1406,6 @@
     },
     {
       "time": "2026-12-18T01:34:55.297464+00:00",
-      "text": "\u2714 Market remains Bearish"
-    },
-    {
-      "time": "2026-12-17T18:08:34.109018+00:00",
       "text": "\u2714 Market remains Bearish"
     }
   ]
